@@ -1,0 +1,122 @@
+[
+  {
+    "name": "score_job",
+    "description": "Score job vs profile",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "profile": {
+          "type": "object"
+        },
+        "job": {
+          "type": "object"
+        }
+      }
+    }
+  },
+  {
+    "name": "rank_jobs_exact",
+    "description": "Exact ranking",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "profile": {
+          "type": "object"
+        },
+        "job": {
+          "type": "object"
+        }
+      }
+    }
+  },
+  {
+    "name": "masterclass_letter",
+    "description": "Proof-based letter, never sends",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "profile": {
+          "type": "object"
+        },
+        "job": {
+          "type": "object"
+        }
+      }
+    }
+  },
+  {
+    "name": "company_research",
+    "description": "Public company links/signals",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "profile": {
+          "type": "object"
+        },
+        "job": {
+          "type": "object"
+        }
+      }
+    }
+  },
+  {
+    "name": "targeted_search_links",
+    "description": "International/local search links",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "profile": {
+          "type": "object"
+        },
+        "job": {
+          "type": "object"
+        }
+      }
+    }
+  },
+  {
+    "name": "adaptive_questions",
+    "description": "Next precise questions",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "profile": {
+          "type": "object"
+        },
+        "job": {
+          "type": "object"
+        }
+      }
+    }
+  },
+  {
+    "name": "evening_recap",
+    "description": "Evening recap",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "profile": {
+          "type": "object"
+        },
+        "job": {
+          "type": "object"
+        }
+      }
+    }
+  },
+  {
+    "name": "classify_reply",
+    "description": "Classify recruiter reply",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "profile": {
+          "type": "object"
+        },
+        "job": {
+          "type": "object"
+        }
+      }
+    }
+  }
+]

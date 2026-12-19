@@ -1,0 +1,2 @@
+# Accessibility & devices
+Skip link, semantic landmarks, aria-live announcements, visible focus ring, 44px targets, 16px inputs, responsive single-column mobile, RTL (Arabic/Persian), reduced-motion and high-contrast media queries, print stylesheet, PWA offline shell. Works without account, without network after first load (feeds/search links need network).

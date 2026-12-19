@@ -1,0 +1,162 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Job Hunt Agent local tools",
+    "version": "3.0.0",
+    "description": "Local MCP/stdio tools described as HTTP for documentation; no hosted server, no personal data leaves the device."
+  },
+  "paths": {
+    "/tools/score_job": {
+      "post": {
+        "summary": "Score job vs profile",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON result"
+          }
+        }
+      }
+    },
+    "/tools/rank_jobs_exact": {
+      "post": {
+        "summary": "Exact ranking",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON result"
+          }
+        }
+      }
+    },
+    "/tools/masterclass_letter": {
+      "post": {
+        "summary": "Proof-based letter, never sends",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON result"
+          }
+        }
+      }
+    },
+    "/tools/company_research": {
+      "post": {
+        "summary": "Public company links/signals",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON result"
+          }
+        }
+      }
+    },
+    "/tools/targeted_search_links": {
+      "post": {
+        "summary": "International/local search links",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON result"
+          }
+        }
+      }
+    },
+    "/tools/adaptive_questions": {
+      "post": {
+        "summary": "Next precise questions",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON result"
+          }
+        }
+      }
+    },
+    "/tools/evening_recap": {
+      "post": {
+        "summary": "Evening recap",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON result"
+          }
+        }
+      }
+    },
+    "/tools/classify_reply": {
+      "post": {
+        "summary": "Classify recruiter reply",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON result"
+          }
+        }
+      }
+    }
+  }
+}

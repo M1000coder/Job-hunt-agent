@@ -1,0 +1,87 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Job Hunt Agent v3 — free job search assistant</title><meta name="theme-color" content="#0f172a"><meta name="description" content="Free local-first job hunt assistant: precise questionnaire, international sources, exact ranking, company research, validated emails, evening recap."><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="assets/hero.svg"><link rel="stylesheet" href="style.css"></head><body><a class="skip" href="#main">Skip to content</a><noscript><p style="padding:16px">Job Hunt Agent needs JavaScript; all data stays local.</p></noscript>
+<header><h1>🎯 Job Hunt Agent <span>v3</span></h1><p data-i18n="tagline">Answer, get matched jobs, approve each one, validate the exact email, track replies.</p><label><span data-i18n="language">Language</span> <select id="uiLang" aria-label="Interface language"></select></label></header>
+<main id="main">
+<section id="profile" aria-labelledby="h-profile"><h2 id="h-profile">1 · <span data-i18n="profile">Your profile &amp; what you want</span></h2>
+<label><span data-i18n="name">Your name</span> <input id="name" placeholder="Alex Martin"></label>
+<label><span data-i18n="email">Email</span> <input id="email" type="email" placeholder="alex@example.com"></label>
+<label><span data-i18n="linkedin">LinkedIn profile URL</span> <input id="linkedin" placeholder="https://www.linkedin.com/in/…"></label>
+<label><span data-i18n="titles">Job titles you want</span> <input id="titles" placeholder="video editor, motion designer"></label>
+<label><span data-i18n="skills">Skills</span> <input id="skills" placeholder="Premiere, After Effects, TikTok"></label>
+<label><span data-i18n="location">Location</span> <input id="location" placeholder="Lille"></label>
+<label><input id="remote" type="checkbox"> <span data-i18n="remote">Remote OK</span></label>
+<label><span data-i18n="contract">Contract</span> <select id="contract"><option value="">Any</option><option>CDI</option><option>CDD</option><option>Freelance</option><option>Stage</option><option>Alternance</option></select></label>
+<label><span data-i18n="salary">Minimum salary / year</span> <input id="salaryMin" type="number" min="0"></label>
+<label><span data-i18n="exclude">Exclude keywords</span> <input id="exclude" placeholder="senior, unpaid"></label>
+<label><span data-i18n="summary">Summary</span> <textarea id="summary" rows="3"></textarea></label>
+<label><span data-i18n="experience">Experience</span> <textarea id="experience" rows="2"></textarea></label>
+<label><span data-i18n="cv">CV text (local)</span> <textarea id="cv" rows="4"></textarea></label>
+<label>CV file (PDF or TXT, analysed locally) <input id="cvFile" type="file" accept=".pdf,.txt,.md"></label>
+<button id="analyzeCv" data-i18n="analyze">Analyse my CV</button> <span id="cvAnalysis"></span><br>
+<details open><summary><b data-i18n="questionnaire">Precise questionnaire</b> — the more exact, the better the match &amp; letter</summary>
+<div class="grid">
+<label>Seniority <input id="seniority" placeholder="junior / mid / senior / alternance"></label>
+<label>Sectors <input id="sectors" placeholder="tech, media, health"></label>
+<label>Must-have skills in job <input id="mustSkills" placeholder="Premiere, English"></label>
+<label>Languages + level <input id="languages" placeholder="French native, English B2"></label>
+<label>Achievements with numbers (one per line) <textarea id="achievements" rows="3" placeholder="+40% views in 3 months&#10;30 videos/month delivered"></textarea></label>
+<label>Portfolio / GitHub URL <input id="portfolio" placeholder="https://…"></label>
+<label>Education &amp; certifications <input id="education"></label>
+<label>Countries/cities <input id="countries" placeholder="FR, BE, Remote EU"></label>
+<label>Work authorisation / visa <input id="workAuth" placeholder="EU citizen, no sponsorship"></label>
+<label>Remote mode <input id="remoteMode" placeholder="remote / hybrid 2d / on-site"></label>
+<label>Max commute km <input id="commuteKm" type="number" min="0"></label>
+<label>Timezone + overlap <input id="timezone" placeholder="Europe/Paris, 6h overlap"></label>
+<label>Day rate (freelance) <input id="dayRate" type="number" min="0"></label>
+<label>Benefits wanted <input id="benefits" placeholder="mutuelle, RTT, bonus, equity"></label>
+<label>Schedule constraints <input id="schedule" placeholder="no nights/weekends"></label>
+<label>Travel % accepted <input id="travel"></label>
+<label>Company size <input id="companySize" placeholder="startup / SME / large"></label>
+<label>Company type <input id="companyType" placeholder="agency / product / NGO"></label>
+<label>Dream companies <input id="targetCompanies"></label>
+<label>Never show companies <input id="blockCompanies"></label>
+<label>Values / mission <input id="values" placeholder="climate, education"></label>
+<label>Absolute deal-breakers <input id="dealbreakers" placeholder="unpaid, on-site 5d, night shifts"></label>
+<label>Availability / notice <input id="availability" placeholder="immediately / 1 month"></label>
+<label>Urgency <input id="urgency" placeholder="this week"></label>
+<label>Email tone <select id="letterTone"><option>warm</option><option>formal</option><option>bold</option><option>short</option></select></label>
+<label>Email language <select id="letterLang"><option value="">auto (job language)</option><option>en</option><option>fr</option><option>es</option><option>de</option><option>it</option><option>pt</option><option>nl</option></select></label>
+</div>
+<button id="checkProfile" type="button">Check completeness + next precise questions</button>
+<div id="profileCheck" aria-live="polite"></div>
+</details>
+<button id="saveProfile" data-i18n="save">Save profile locally</button>
+<p><a id="linkedinSearch" href="#" target="_blank" rel="noopener">Open my LinkedIn job search (official, manual) ↗</a> — then use LinkedIn “Set alert” for daily emails. No scraping, no auto-apply.</p>
+</section>
+<section aria-labelledby="h-find"><h2 id="h-find">2 · <span data-i18n="find">Find jobs (free public sources)</span></h2>
+<button id="fetchJobs" data-i18n="fetch">Fetch free sources</button>
+<p id="fetchStatus" aria-live="polite"></p>
+<details><summary>More sources with free keys (guides)</summary>
+<ul><li><b>France Travail</b> — free account on francetravail.io, OAuth2, reuse licence. See docs/SOURCES.md.</li>
+<li><b>Adzuna</b> — free app_id/app_key, personal job search, attribution. See docs/SOURCES.md.</li>
+<li><b>LinkedIn</b> — official search link + job alerts only; no public search API, scraping prohibited.</li></ul></details>
+<details open><summary><b data-i18n="sources">International &amp; local sources</b> — targeted search links (official sites, small ads, public services)</summary>
+<label>Country filter <select id="sourceCountry"><option value="">Relevant + global</option></select></label>
+<label>Kind <select id="sourceKind"><option value="">All kinds</option><option>public</option><option>aggregator</option><option>small-ads</option><option>remote</option><option>startup</option><option>freelance</option><option>tech</option><option>design</option><option>agency</option><option>ngo</option><option>research</option></select></label>
+<button id="sourceLinksBtn" type="button">Build my targeted search links</button>
+<div id="sourceLinks" aria-live="polite"></div></details>
+<div id="jobs" aria-live="polite"></div></section>
+<section aria-labelledby="h-apps"><h2 id="h-apps">3 · <span data-i18n="apps">Applications &amp; replies</span></h2>
+<div id="apps"></div>
+<h3>Import replies / applications (CSV · TSV · JSON · NDJSON · XML/RSS · YAML · Markdown)</h3>
+<p>Columns: company,title,status,sentAt,replyAt,replyNote — paste or choose file.</p>
+<textarea id="csv" rows="4" placeholder="company,title,status,sentAt,replyAt,replyNote"></textarea>
+<button id="importCsv">Import (auto-detect format)</button>
+<h3 data-i18n="dashboard">Dashboard</h3><div id="dashboard"></div>
+<h3>Follow-ups due (7+ days, no reply)</h3><div id="followups"></div>
+<h3>Classify a reply</h3><textarea id="replyText" rows="3" placeholder="Paste the recruiter reply…"></textarea><button id="classifyBtn">Classify</button> <span id="classifyOut"></span>
+<h3>LinkedIn official data export</h3><p>LinkedIn Settings → Data privacy → Get a copy of your data. Import Positions.csv / Skills.csv / Profile.csv here (local only).</p>
+<input id="linkedinFiles" type="file" accept=".csv" multiple> <span id="linkedinOut"></span>
+<h3>Calendar</h3><button id="icsBtn">Export follow-ups & interviews (.ics)</button>
+<h3 data-i18n="recap">Evening recap</h3><button id="recapBtn">Generate tonight's recap</button>
+<pre id="recap"></pre>
+<label>Export format <select id="exportFormat"><option>json</option><option>csv</option><option>tsv</option><option>markdown</option><option>yaml</option><option>xml</option><option>html</option><option>ndjson</option></select></label><button id="exportBtn" data-i18n="export">Export my data</button>
+</section>
+</main>
+<footer>Free &amp; MIT · Your data stays in this browser · Every email needs your exact validation before sending · Sources credited with links back.</footer>
+<script src="i18n.js"></script><script src="core.js"></script><script src="pro.js"></script><script src="formats.js"></script><script src="app.js"></script></body></html>

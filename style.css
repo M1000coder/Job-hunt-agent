@@ -1,0 +1,15 @@
+body{font-family:system-ui,sans-serif;max-width:900px;margin:auto;padding:16px;line-height:1.5;background:#0f172a;color:#e2e8f0}
+header,section{background:#1e293b;border-radius:14px;padding:18px;margin:14px 0}
+label{display:block;margin:10px 0}input,textarea,select{width:100%;padding:9px;border-radius:8px;border:1px solid #475569;background:#0f172a;color:#e2e8f0;box-sizing:border-box}
+input[type=checkbox]{width:auto}button{background:#22c55e;border:0;padding:10px 16px;border-radius:9px;font-weight:700;cursor:pointer;margin:4px 4px 4px 0}
+a{color:#7dd3fc}.job,.app{border:1px solid #475569;border-radius:12px;padding:14px;margin:12px 0}pre{white-space:pre-wrap;background:#0f172a;padding:14px;border-radius:10px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:8px;top:8px;background:#fff;color:#000;padding:8px;z-index:9}
+:focus-visible{outline:3px solid #facc15;outline-offset:2px}
+button,input,select,textarea{min-height:44px;font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:8px 16px}
+details{margin:12px 0}summary{cursor:pointer;padding:8px 0;font-weight:600}
+[dir=rtl] body{text-align:right}
+@media(max-width:640px){body{padding:8px}header,section{padding:12px;border-radius:10px}button{width:100%;margin:6px 0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+@media(prefers-contrast:more){body{background:#000;color:#fff}header,section{background:#111;border:2px solid #fff}a{color:#ffff00}}
+@media print{button,details{display:none}body{background:#fff;color:#000}header,section{background:#fff}}

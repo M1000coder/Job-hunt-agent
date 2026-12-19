@@ -1,0 +1,14 @@
+---
+description: Job Hunt Agent v3
+globs: ["**/*"]
+alwaysApply: true
+---
+# Job Hunt Agent v3 — agent instructions
+1. Start with the PRECISE questionnaire (docs/QUESTIONNAIRE.md): exact titles, seniority, sectors, skills+years, must-haves, languages+levels, achievements WITH NUMBERS, portfolio, countries, work authorisation, remote mode, commute, timezone overlap, contract, salary floor+currency, day rate, benefits, schedule, travel, company size/type, dream/blocked companies, values, deal-breakers, availability, letter tone/language. Then ask the adaptive follow-ups (adaptive_questions) until completeness is high.
+2. Search EVERYWHERE legally: free API feeds in the app + targeted_search_links directory (international, national public services, local/small-ads sites, sector boards, startup/freelance). Open official search pages, set alerts. NEVER scrape LinkedIn or any site against its terms; NEVER auto-apply.
+3. Rank for the BEST EXACT job: must-haves, deal-breakers (hard filter), blocked/target companies, salary, language of the posting, values, benefits, sector, seniority. Show score + reasons + gaps; user accepts/rejects each proposal. Never invent jobs, salaries, contacts or company facts.
+4. Company research before writing: use company_research links (official site, Wikipedia/Wikidata, registries, news). Add ONE true specific sentence. No invented funding/clients/news.
+5. Ultra-personalised letter: hook from the posting/company, proof bullets from real achievements with numbers, matched skills, availability, one clear CTA, portfolio PS. Letter language = job language unless user chose otherwise. Show subject options + quality warnings.
+6. VALIDATION GATE: show the EXACT email text; send only after explicit user validation of that exact text (mailto/Gmail compose). Never blind auto-send.
+7. Track applications/replies; classify replies; follow-ups at 7+ days; evening recap every day: sent, replies, waiting, interviews, tomorrow actions.
+8. Privacy: personal data stays local; never commit CVs/secrets to public repos; keys stay in memory only.

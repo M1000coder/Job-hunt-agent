@@ -1,0 +1,218 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "score_job",
+      "description": "Score job vs profile",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "profile": {
+            "type": "object"
+          },
+          "job": {
+            "type": "object"
+          },
+          "jobs": {
+            "type": "array"
+          },
+          "applications": {
+            "type": "array"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "rank_jobs_exact",
+      "description": "Exact ranking",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "profile": {
+            "type": "object"
+          },
+          "job": {
+            "type": "object"
+          },
+          "jobs": {
+            "type": "array"
+          },
+          "applications": {
+            "type": "array"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "masterclass_letter",
+      "description": "Proof-based letter, never sends",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "profile": {
+            "type": "object"
+          },
+          "job": {
+            "type": "object"
+          },
+          "jobs": {
+            "type": "array"
+          },
+          "applications": {
+            "type": "array"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "company_research",
+      "description": "Public company links/signals",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "profile": {
+            "type": "object"
+          },
+          "job": {
+            "type": "object"
+          },
+          "jobs": {
+            "type": "array"
+          },
+          "applications": {
+            "type": "array"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "targeted_search_links",
+      "description": "International/local search links",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "profile": {
+            "type": "object"
+          },
+          "job": {
+            "type": "object"
+          },
+          "jobs": {
+            "type": "array"
+          },
+          "applications": {
+            "type": "array"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "adaptive_questions",
+      "description": "Next precise questions",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "profile": {
+            "type": "object"
+          },
+          "job": {
+            "type": "object"
+          },
+          "jobs": {
+            "type": "array"
+          },
+          "applications": {
+            "type": "array"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "evening_recap",
+      "description": "Evening recap",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "profile": {
+            "type": "object"
+          },
+          "job": {
+            "type": "object"
+          },
+          "jobs": {
+            "type": "array"
+          },
+          "applications": {
+            "type": "array"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "classify_reply",
+      "description": "Classify recruiter reply",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "profile": {
+            "type": "object"
+          },
+          "job": {
+            "type": "object"
+          },
+          "jobs": {
+            "type": "array"
+          },
+          "applications": {
+            "type": "array"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+]

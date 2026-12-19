@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "job-hunt-agent": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "mcp/server.js"
+      ]
+    }
+  }
+}

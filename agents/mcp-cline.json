@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "job-hunt-agent": {
+      "command": "node",
+      "args": [
+        "mcp/server.js"
+      ],
+      "disabled": false
+    }
+  }
+}

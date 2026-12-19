@@ -1,0 +1,5 @@
+# Source directory — search everywhere, legally
+
+93 targeted search sources across 29 country codes + global/EU: public employment services (France Travail, APEC, EURES, Bundesagentur, GOV.UK, USAJOBS, Job Bank Canada, MyCareersFuture…), aggregators (Indeed, Glassdoor, HelloWork, StepStone, InfoJobs, Naukri, SEEK…), small-ads/local (Leboncoin, Craigslist, Gumtree, Kleinanzeigen, Marktplaats, Milanuncios, Subito, OLX, Kijiji, Dubizzle…), remote boards (Remote OK, Remotive, We Work Remotely, Jobicy), startups (Wellfound, YC, Welcome to the Jungle, Product Hunt), freelance (Malt, Upwork, Fiverr), sector boards (tech, design, health, education, hospitality, construction, finance, sales, marketing, NGO, research), agencies (Adecco, Manpower, Randstad), LinkedIn official search + alerts.
+How: fill the questionnaire → "Build my targeted search links" (filter country/kind) → open, set alerts, import/paste offers you like (any format). The 5 API feeds fetch directly in-app; France Travail/Adzuna with your free keys (docs/SOURCES.md).
+Never: scraping LinkedIn/sites against terms, auto-apply, fake accounts. Links only, you stay in control.
