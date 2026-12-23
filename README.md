@@ -1,5 +1,7 @@
 # Job Hunt Agent v3
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/m1000coder/job-hunt-agent)](https://m8ven.ai/mcp/m1000coder/job-hunt-agent?s=readme)
+
 ![hero](assets/hero.svg)
 
 **Answer a questionnaire, get matched job proposals, approve each one, send a validated email, track replies, read your evening recap.**
